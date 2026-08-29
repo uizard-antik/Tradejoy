@@ -1,0 +1,156 @@
+/* ==========================================================================
+   BRAND DESIGN SYSTEM TOKENS - TRADING DASHBOARD
+   ========================================================================== */
+
+/* 1. Light Mode Tokens (Default / :root) - Custom Brand Colors */
+:root {
+  /* Website & Component Surfaces */
+  --canvas-void: #EAEBF4;      /* Website Background */
+  --surface-card: #FFFFFF;     /* Components Background */
+  --surface-metric: #F4F5FA;   /* Inner Metric / Input Background */
+  --surface-header: #E0ECEB;   /* Active / Header Tint Background */
+  --surface-elevated: rgba(255, 255, 255, 0.95);
+
+  /* Brand Accents & Signals */
+  --accent-lime: #1B867F;      /* Requested Accent Color */
+  --accent-lime-hover: #156d67;
+  --accent-lime-subtle: rgba(27, 134, 127, 0.12);
+  --accent-lime-pill: #1B867F; /* Accent buttons / badges */
+  --signal-red: #dc2626;       /* Price decrease red */
+  --signal-red-subtle: rgba(220, 38, 38, 0.1);
+
+  /* Heatmap Spectrum (Light Mode) */
+  --heat-neg-6: #ef4444;
+  --heat-neg-3: #fca5a5;
+  --heat-neg-1: #fee2e2;
+  --heat-zero: #EAEBF4;
+  --heat-pos-1: #d2ebe9;
+  --heat-pos-3: #7ac4bf;
+  --heat-pos-6: #1B867F;
+
+  /* Typography Colors (Exact Requested Palette) */
+  --text-primary: #000000;     /* Darkest text (Headers, main values) */
+  --text-secondary: #52525B;   /* Lighter text (Labels, subtitles) */
+  --text-muted: #A1A1AA;       /* Lightest text (Timestamps, placeholders, inactive tabs) */
+  --text-disabled: #A1A1AA;
+  --text-placeholder: #A1A1AA;
+
+  /* Borders & Gradients */
+  --border: rgba(82, 82, 91, 0.18);
+  --border-subtle: rgba(82, 82, 91, 0.1);
+  --border-nav: rgba(82, 82, 91, 0.15);
+  --border-slate-from: rgba(82, 82, 91, 0.2);
+  --border-slate-via: rgba(82, 82, 91, 0.1);
+  --border-slate-to: rgba(82, 82, 91, 0.02);
+
+  /* Standard UI component mappings */
+  --background: #EAEBF4;
+  --foreground: #000000;
+  --card: #FFFFFF;
+  --card-foreground: #000000;
+  --popover: #FFFFFF;
+  --popover-foreground: #000000;
+  --primary: #1B867F;
+  --primary-foreground: #FFFFFF;
+  --secondary: #E0ECEB;
+  --secondary-foreground: #000000;
+  --muted: #F4F5FA;
+  --muted-foreground: #52525B;
+  --accent: #E0ECEB;
+  --accent-foreground: #1B867F;
+  --destructive: #dc2626;
+  --destructive-foreground: #FFFFFF;
+  --input: rgba(82, 82, 91, 0.18);
+  --ring: #1B867F;
+
+  /* Sidebar Tokens */
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #52525B;
+  --sidebar-primary: #1B867F;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #E0ECEB;
+  --sidebar-accent-foreground: #1B867F;
+  --sidebar-border: rgba(82, 82, 91, 0.15);
+  --sidebar-ring: #1B867F;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-card: 12px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --transition-fast: 0.15s ease-out;
+  --transition-normal: 0.25s ease-in-out;
+}
+
+/* 2. Dark Mode Tokens (.dark) */
+.dark {
+  --canvas-void: #000c0c;
+  --surface-card: #0d1818;
+  --surface-metric: #192424;
+  --surface-header: #163a38;
+  --surface-elevated: rgba(22, 58, 56, 0.45);
+
+  --accent-lime: #b7ff64;
+  --accent-lime-hover: #92e237;
+  --accent-lime-subtle: rgba(183, 255, 100, 0.12);
+  --accent-lime-pill: #b7ff64;
+  --signal-red: #ff2c2c;
+  --signal-red-subtle: rgba(255, 44, 44, 0.15);
+
+  --heat-neg-6: #f51e1e;
+  --heat-neg-3: #552424;
+  --heat-neg-1: #864141;
+  --heat-zero: #52525b;
+  --heat-pos-1: #477f7c;
+  --heat-pos-3: #163a38;
+  --heat-pos-6: #b7ff64;
+
+  --text-primary: #ffffff;
+  --text-secondary: #eaebf4;
+  --text-muted: #9da6ab;
+  --text-disabled: #52525b;
+  --text-placeholder: #aab2b2;
+
+  --border: rgba(61, 70, 70, 0.45);
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-nav: rgba(255, 255, 255, 0.15);
+
+  --background: #000c0c;
+  --foreground: #ffffff;
+  --card: #0d1818;
+  --card-foreground: #ffffff;
+  --popover: #0d1818;
+  --popover-foreground: #ffffff;
+  --primary: #b7ff64;
+  --primary-foreground: #000000;
+  --secondary: #163a38;
+  --secondary-foreground: #eaebf4;
+  --muted: #192424;
+  --muted-foreground: #9da6ab;
+  --accent: #163a38;
+  --accent-foreground: #b7ff64;
+  --destructive: #ff2c2c;
+  --destructive-foreground: #ffffff;
+  --input: rgba(61, 70, 70, 0.5);
+  --ring: #b7ff64;
+
+  --sidebar: #0d1818;
+  --sidebar-foreground: #eaebf4;
+  --sidebar-primary: #b7ff64;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: #163a38;
+  --sidebar-accent-foreground: #b7ff64;
+  --sidebar-border: rgba(61, 70, 70, 0.4);
+  --sidebar-ring: #b7ff64;
+}
+
+body {
+  background-color: var(--canvas-void);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
